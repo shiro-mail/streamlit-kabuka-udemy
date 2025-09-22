@@ -1,0 +1,14 @@
+{
+  "purchase_prices": {
+    "TOYOTA": 2462,
+    "NTT": 157,
+    "KANDEN": 1716,
+    "EXA-W": 516
+  },
+  "share_counts": {
+    "TOYOTA": 5700,
+    "NTT": 100000,
+    "KANDEN": 5800,
+    "EXA-W": 5800
+  }
+}
